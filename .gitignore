@@ -1,0 +1,32 @@
+# Sanal ortamlar ve yerel ayarlar
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/
+.idea/
+
+# Python ve Jupyter önbellekleri
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+*.log
+
+# Veri dosyaları ve eğitilmiş modeller
+/data/raw/
+/data/processed/
+/models/**/*.joblib
+/models/**/*.pkl
+/models/**/*.ubj
+
+*.zip
