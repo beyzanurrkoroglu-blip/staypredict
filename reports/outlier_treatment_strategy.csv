@@ -1,0 +1,23 @@
+﻿Variable / Condition,Assessment,Strategy,Proposed Treatment
+Negative ADR,Potential pricing inconsistency,Review / Impute,Evaluate missing-value treatment with training-only imputation
+Zero ADR,Mixed operational scenarios,Retain,Preserve legitimate zero-priced reservations
+High ADR,Potential premium pricing,Retain,Evaluate model sensitivity and robust transformations
+Maximum ADR,Exceptionally extreme value,Review,Evaluate training-based capping and sensitivity
+Zero Guests,Potential administrative records,Review,Assess eligibility for the prediction population
+Zero Nights,Possible non-overnight reservations,Review,Evaluate operational relevance
+Minors Without Adults,Unusual guest composition,Review,Assess booking context before treatment
+Extreme Guest Counts,Potential group bookings,Review,Evaluate booking structure and model sensitivity
+Extended Stay Duration,Potential legitimate extended stays,Retain,Evaluate robust transformations
+Long Lead Time,Advance reservations,Retain,Preserve potentially useful predictive information
+Same-Day Reservations,Valid booking behavior,Retain,Preserve same-day booking information
+Booking Changes,Potential post-booking information,Exclude,Exclude from booking-time prediction
+Previous Cancellations,Concentrated historical counts,Retain,Verify historical availability at booking time
+Previous Bookings Not Canceled,Concentrated historical counts,Retain,Verify historical availability at booking time
+Days in Waiting List,Potential post-booking information,Exclude,Exclude unless prediction-time availability is verified
+Special Requests,Customer preferences,Review,Verify availability at booking time
+Reserved Room Type P,Rare room category,Review,Preserve and assess category validity
+Assigned Room Type,Potential data leakage,Exclude,Exclude from booking-time prediction
+Room Change Indicator,Derived post-booking information,Exclude,Exclude from predictive features
+Reservation Status,Direct target leakage,Exclude,Use exclusively for exploratory analysis
+Reservation Status Date,Outcome-related information,Exclude,Reserve for temporal validation assessment
+Temporal Inconsistencies,Potential operational discrepancies,Review,Assess during chronological validation

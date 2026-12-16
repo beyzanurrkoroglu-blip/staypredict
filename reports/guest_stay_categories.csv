@@ -1,0 +1,7 @@
+﻿Category,Records,Share (%),Canceled,Non-Canceled,Cancellation Rate (%),Zero ADR
+Missing Information,4,0.003350364352123293,4,0,100.0,0
+Negative Values,0,0.0,0,0,,0
+Zero Guests and Zero Nights,70,0.058631376162157633,12,58,17.142857142857142,70
+Zero Guests and Positive Nights,110,0.09213501968339056,13,97,11.818181818181818,79
+Positive Guests and Zero Nights,645,0.5402462517798811,23,622,3.565891472868217,645
+Positive Guests and Positive Nights,118561,99.30563698802246,44172,74389,37.2567707762249,1165

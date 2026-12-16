@@ -1,0 +1,13 @@
+﻿Variable,Valid Count,Min,Q1,Q3,Max,IQR,Lower Bound,Upper Bound,Lower Outliers,Upper Outliers,Total Outliers,Outlier (%),Method
+adults,119390,0.0,2.0,2.0,55.0,0.0,2.0,2.0,23430,6280,29710,24.88483122539576,Zero IQR - Review
+booking_changes,119390,0.0,0.0,0.0,21.0,0.0,0.0,0.0,0,18076,18076,15.140296507245163,Zero IQR - Review
+children,119386,0.0,0.0,0.0,10.0,0.0,0.0,0.0,0,8590,8590,7.195148509875529,Zero IQR - Review
+previous_cancellations,119390,0.0,0.0,0.0,26.0,0.0,0.0,0.0,0,6484,6484,5.430940614791859,Zero IQR - Review
+adr,119390,-6.38,69.29,126.0,5400.0,56.709999999999994,-15.774999999999991,211.065,0,3793,3793,3.176982996900913,Standard IQR
+days_in_waiting_list,119390,0.0,0.0,0.0,391.0,0.0,0.0,0.0,0,3698,3698,3.097411843537985,Zero IQR - Review
+previous_bookings_not_canceled,119390,0.0,0.0,0.0,72.0,0.0,0.0,0.0,0,3620,3620,3.0320797386715803,Zero IQR - Review
+stays_in_week_nights,119390,0.0,1.0,3.0,50.0,2.0,-2.0,6.0,0,3354,3354,2.809280509255381,Standard IQR
+lead_time,119390,0.0,18.0,160.0,737.0,142.0,-195.0,373.0,0,3005,3005,2.5169612195326243,Standard IQR
+total_of_special_requests,119390,0.0,0.0,1.0,5.0,1.0,-1.5,2.5,0,2877,2877,2.409749560264679,Standard IQR
+babies,119390,0.0,0.0,0.0,10.0,0.0,0.0,0.0,0,917,917,0.768071027724265,Zero IQR - Review
+stays_in_weekend_nights,119390,0.0,0.0,2.0,19.0,2.0,-3.0,5.0,0,265,265,0.22196163832816818,Standard IQR

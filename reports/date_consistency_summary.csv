@@ -1,0 +1,14 @@
+﻿Consistency Check,Records,Share (%),Status
+Invalid Arrival Date,0,0.0,Passed
+Invalid Reservation Status Date,0,0.0,Passed
+Invalid Estimated Booking Date,0,0.0,Passed
+Unknown Reservation Status,0,0.0,Passed
+Check-Out with Canceled Target,0,0.0,Passed
+Canceled with Non-Canceled Target,0,0.0,Passed
+No-Show with Non-Canceled Target,0,0.0,Passed
+Booking After Arrival,0,0.0,Passed
+Status Before Estimated Booking,0,0.0,Passed
+Check-Out Before Arrival,0,0.0,Passed
+Check-Out Date Mismatch,27,0.02261495937683223,Review Required
+Cancellation After Arrival,0,0.0,Passed
+No-Show Before Arrival,1,0.0008375910880308232,Review Required

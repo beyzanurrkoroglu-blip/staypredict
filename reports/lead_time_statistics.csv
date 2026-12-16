@@ -1,0 +1,20 @@
+﻿Metric,Value
+Total Records,119390.0
+Missing Values,0.0
+Unique Values,479.0
+Minimum,0.0
+Mean,104.01141636652986
+Median,69.0
+Standard Deviation,106.86309704798794
+First Quartile (Q1),18.0
+Third Quartile (Q3),160.0
+Interquartile Range,142.0
+90th Percentile,265.0
+95th Percentile,320.0
+99th Percentile,444.0
+99.9th Percentile,605.0
+Maximum,737.0
+IQR Lower Bound,-195.0
+IQR Upper Bound,373.0
+Extreme Upper Bound,586.0
+Skewness,1.3465498727254273
