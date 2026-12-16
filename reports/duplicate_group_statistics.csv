@@ -1,0 +1,11 @@
+﻿No,Metric,Value
+1,Total Duplicate Groups,8171.0
+2,Total Records in Duplicate Groups,40165.0
+3,Average Group Size,4.915555011626484
+4,Median Group Size,2.0
+5,Minimum Group Size,2.0
+6,Maximum Group Size,180.0
+7,25th Percentile (Q1),2.0
+8,75th Percentile (Q3),4.0
+9,90th Percentile (P90),10.0
+10,95th Percentile (P95),20.0

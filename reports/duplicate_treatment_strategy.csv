@@ -1,0 +1,9 @@
+﻿No,Component,Decision,Status
+1,Original Dataset,Retain,Completed
+2,Exact Duplicate Removal,Do Not Automatically Remove,Completed
+3,Deduplicated Dataset,Retain for Comparison,Completed
+4,Duplicate Indicator,Exclude from Predictors,Planned
+5,Group-Aware Validation,Implement,Planned
+6,Data Leakage Prevention,Implement,Planned
+7,Model Sensitivity Analysis,Compare Training Scenarios,Planned
+8,Final Training Strategy,Determine After Validation,Pending

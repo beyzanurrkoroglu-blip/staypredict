@@ -1,0 +1,33 @@
+﻿No,Variable,Data Type,Description,Unique Values,Missing Values,Missing Percentage (%),Modeling Role
+1,hotel,str,Type of hotel (City Hotel or Resort Hotel),2,0,0.0,Candidate Feature
+2,is_canceled,int64,"Booking cancellation status (1 = Canceled, 0 = Not Canceled)",2,0,0.0,Target
+3,lead_time,int64,Number of days between booking and arrival,479,0,0.0,Candidate Feature
+4,arrival_date_year,int64,Year of scheduled arrival,3,0,0.0,Candidate Feature
+5,arrival_date_month,str,Month of scheduled arrival,12,0,0.0,Candidate Feature
+6,arrival_date_week_number,int64,Week number of scheduled arrival,53,0,0.0,Candidate Feature
+7,arrival_date_day_of_month,int64,Day of the month of scheduled arrival,31,0,0.0,Candidate Feature
+8,stays_in_weekend_nights,int64,Number of weekend nights booked,17,0,0.0,Candidate Feature
+9,stays_in_week_nights,int64,Number of weekday nights booked,35,0,0.0,Candidate Feature
+10,adults,int64,Number of adults included in the booking,14,0,0.0,Candidate Feature
+11,children,float64,Number of children included in the booking,5,4,0.003,Candidate Feature
+12,babies,int64,Number of babies included in the booking,5,0,0.0,Candidate Feature
+13,meal,str,Type of meal package booked,5,0,0.0,Candidate Feature
+14,country,str,Country of origin of the guest,177,488,0.409,Candidate Feature
+15,market_segment,str,Market segment associated with the booking,8,0,0.0,Candidate Feature
+16,distribution_channel,str,Booking distribution channel,5,0,0.0,Candidate Feature
+17,is_repeated_guest,int64,Indicates whether the guest is a returning guest,2,0,0.0,Candidate Feature
+18,previous_cancellations,int64,Number of previous canceled bookings,15,0,0.0,Candidate Feature
+19,previous_bookings_not_canceled,int64,Number of previous bookings not canceled,73,0,0.0,Candidate Feature
+20,reserved_room_type,str,Room type originally reserved,10,0,0.0,Candidate Feature
+21,assigned_room_type,str,Room type assigned to the guest,12,0,0.0,Requires Review
+22,booking_changes,int64,Number of changes made to the booking,21,0,0.0,Requires Review
+23,deposit_type,str,Deposit category associated with the booking,3,0,0.0,Requires Review
+24,agent,float64,Identifier of the travel agency,333,16340,13.686,Identifier
+25,company,float64,Identifier of the company associated with the booking,352,112593,94.307,Identifier
+26,days_in_waiting_list,int64,Number of days spent on the waiting list,128,0,0.0,Requires Review
+27,customer_type,str,Customer or booking category,4,0,0.0,Candidate Feature
+28,adr,float64,Average daily rate,8879,0,0.0,Requires Review
+29,required_car_parking_spaces,int64,Number of parking spaces requested,5,0,0.0,Requires Review
+30,total_of_special_requests,int64,Number of special requests made by the guest,6,0,0.0,Requires Review
+31,reservation_status,str,Final reservation status,3,0,0.0,Data Leakage - Exclude
+32,reservation_status_date,str,Date of the last reservation status update,926,0,0.0,Data Leakage - Exclude

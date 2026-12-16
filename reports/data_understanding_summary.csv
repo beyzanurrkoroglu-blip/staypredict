@@ -1,0 +1,17 @@
+﻿No,Metric,Value
+1,Total Bookings,"119,390"
+2,Total Variables,32
+3,Numerical Data Types,20
+4,String Data Types,12
+5,Variables with Missing Values,4
+6,Target Variable,is_canceled
+7,Canceled Bookings,"44,224"
+8,Not Canceled Bookings,"75,166"
+9,Cancellation Rate,37.04%
+10,Average Lead Time,104.01 days
+11,Median Lead Time,69 days
+12,Average Daily Rate,101.83
+13,Average Planned Stay,3.43 nights
+14,Hotel Types,2
+15,Country Codes,177
+16,Arrival Years,2015 - 2017

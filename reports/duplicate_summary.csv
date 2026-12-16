@@ -1,0 +1,9 @@
+﻿No,Metric,Value
+1,Total Records,119390.0
+2,Distinct Row Patterns,87396.0
+3,Duplicate Rows Beyond First Occurrence,31994.0
+4,Duplicate Percentage (%),26.797889270458164
+5,Records in Duplicate Groups,40165.0
+6,Records in Duplicate Groups (%),33.64184605075802
+7,Non-Repeated Records,79225.0
+8,Total Duplicate Groups,8171.0

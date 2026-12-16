@@ -1,0 +1,5 @@
+﻿No,Variable,Missing Count,Missing Percentage (%),Proposed Treatment,Proposed Feature,Rationale,Validation Required,Status
+1,company,112593,94.3069,Create binary indicator,has_company,Potential structural missingness and cancellation rate differences,Evaluate indicator performance,Proposed
+2,agent,16340,13.6862,Create binary indicator,has_agent,Booking channel dependency and potential predictive value,Evaluate indicator performance,Proposed
+3,country,488,0.4087,Impute with Unknown category,country,Low missing percentage and categorical data type,Evaluate Unknown category,Proposed
+4,children,4,0.0034,Median imputation,children,Very few missing observations and numerical count data,Fit median on training data only,Proposed
