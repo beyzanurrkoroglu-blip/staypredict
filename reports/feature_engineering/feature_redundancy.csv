@@ -1,0 +1,36 @@
+Feature,Recommendation,Reason,Data Type,Missing Count
+lead_time,Retain,Original booking timing information,int64,0
+lead_time_log,Evaluate,Alternative representation of lead time,float64,0
+lead_time_group,Evaluate,Business-oriented booking timing segments,category,0
+is_same_day_booking,Evaluate,Potential same-day booking behavior,Int64,0
+is_last_minute_booking,Evaluate,Potential last-minute booking behavior,Int64,0
+is_early_booking,Removal Candidate,Overlaps with lead time and lead time group,Int64,0
+stays_in_week_nights,Retain,Original weekday stay duration,int64,0
+stays_in_weekend_nights,Retain,Original weekend stay duration,int64,0
+total_nights,Evaluate,Combined stay duration representation,int64,0
+has_weekend_stay,Removal Candidate,Derived from weekend stay duration,int64,0
+weekend_night_ratio,Evaluate,Relative weekend stay composition,float64,715
+adults,Retain,Original adult guest count,int64,0
+children,Retain,Original child guest count,float64,4
+babies,Retain,Original infant guest count,int64,0
+total_guests,Evaluate,Combined reservation party size,float64,4
+total_children,Removal Candidate,Derived from children and babies,float64,4
+has_children,Evaluate,Potential family booking indicator,Int64,4
+is_solo_booking,Evaluate,Potential solo traveler behavior,Int64,4
+guest_type,Evaluate,Business-oriented guest segmentation,str,0
+arrival_date_year,Evaluate,Potential historical trend information,int64,0
+arrival_date_month,Evaluate,Original categorical month representation,str,0
+arrival_date_week_number,Removal Candidate,Strong overlap with calendar features,int64,0
+arrival_date_day_of_month,Evaluate,Potential within-month arrival patterns,int64,0
+arrival_month_num,Removal Candidate,Alternative month representations available,Int64,0
+arrival_quarter,Removal Candidate,Overlaps with month and seasonal features,Int64,0
+arrival_season,Evaluate,Business-oriented seasonal representation,str,0
+arrival_day_of_week,Retain,Planned arrival weekday information,Int64,0
+is_weekend_arrival,Evaluate,Potential weekend arrival behavior,Int64,0
+arrival_month_sin,Retain,Cyclical month representation,float64,0
+arrival_month_cos,Retain,Complementary cyclical month representation,float64,0
+hotel,Evaluate,Requires business relevance and booking-time availability assessment,str,0
+meal,Evaluate,Requires business relevance and booking-time availability assessment,str,0
+market_segment,Evaluate,Requires business relevance and booking-time availability assessment,str,0
+distribution_channel,Evaluate,Requires business relevance and booking-time availability assessment,str,0
+reserved_room_type,Evaluate,Requires business relevance and booking-time availability assessment,str,0

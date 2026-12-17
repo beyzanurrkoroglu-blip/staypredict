@@ -1,0 +1,21 @@
+Engineered Feature,Source Variables,Dependency Type,Relationship,Missing Count
+total_nights,"stays_in_week_nights, stays_in_weekend_nights",Mathematical Sum,Exact,0
+has_weekend_stay,stays_in_weekend_nights,Binary Indicator,Rule-Based,0
+weekend_night_ratio,"stays_in_weekend_nights, total_nights",Ratio,Conditional,715
+total_guests,"adults, children, babies",Mathematical Sum,Exact,4
+total_children,"children, babies",Mathematical Sum,Exact,4
+has_children,total_children,Binary Indicator,Rule-Based,4
+is_solo_booking,total_guests,Binary Indicator,Rule-Based,4
+guest_type,"adults, children, babies",Categorical Grouping,Rule-Based,0
+arrival_month_num,arrival_date_month,Calendar Mapping,Exact,0
+arrival_quarter,arrival_month_num,Calendar Mapping,Rule-Based,0
+arrival_season,arrival_month_num,Categorical Grouping,Rule-Based,0
+arrival_day_of_week,"arrival_date_year, arrival_month_num, arrival_date_day_of_month",Calendar Extraction,Exact,0
+is_weekend_arrival,arrival_day_of_week,Binary Indicator,Rule-Based,0
+arrival_month_sin,arrival_month_num,Cyclical Transformation,Exact,0
+arrival_month_cos,arrival_month_num,Cyclical Transformation,Exact,0
+lead_time_log,lead_time,Logarithmic Transformation,Exact,0
+lead_time_group,lead_time,Categorical Grouping,Rule-Based,0
+is_same_day_booking,lead_time,Binary Indicator,Rule-Based,0
+is_last_minute_booking,lead_time,Binary Indicator,Rule-Based,0
+is_early_booking,lead_time,Binary Indicator,Rule-Based,0

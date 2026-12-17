@@ -1,0 +1,7 @@
+Feature,Missing Count,Missing (%),Feature Origin
+weekend_night_ratio,715,0.5988776279420387,Engineered Feature
+children,4,0.003350364352123293,Base Feature
+total_guests,4,0.003350364352123293,Engineered Feature
+total_children,4,0.003350364352123293,Engineered Feature
+has_children,4,0.003350364352123293,Engineered Feature
+is_solo_booking,4,0.003350364352123293,Engineered Feature

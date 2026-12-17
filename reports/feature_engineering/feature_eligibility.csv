@@ -1,0 +1,52 @@
+Feature,Feature Type,Availability,Leakage Risk,Current Candidate,Eligibility,Eligibility Reason,Missing Count
+hotel,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+lead_time,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+arrival_date_year,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+arrival_date_month,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+arrival_date_week_number,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+arrival_date_day_of_month,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+stays_in_weekend_nights,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+stays_in_week_nights,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+adults,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+children,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,4
+babies,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+meal,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+country,Original,Conditionally Available,Conditional Risk,No,Deferred,Requires additional availability or leakage risk validation,488
+market_segment,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+distribution_channel,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+is_repeated_guest,Original,Conditionally Available,Conditional Risk,No,Deferred,Requires additional availability or leakage risk validation,0
+previous_cancellations,Original,Conditionally Available,Conditional Risk,No,Deferred,Requires additional availability or leakage risk validation,0
+previous_bookings_not_canceled,Original,Conditionally Available,Conditional Risk,No,Deferred,Requires additional availability or leakage risk validation,0
+reserved_room_type,Original,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+assigned_room_type,Original,Unavailable,High Risk,No,Excluded,Unavailable at prediction time or unacceptable leakage risk,0
+booking_changes,Original,Unavailable,High Risk,No,Excluded,Unavailable at prediction time or unacceptable leakage risk,0
+deposit_type,Original,Uncertain,Uncertain Risk,No,Deferred,Requires additional availability or leakage risk validation,0
+agent,Original,Conditionally Available,Conditional Risk,No,Deferred,Requires additional availability or leakage risk validation,16340
+company,Original,Conditionally Available,Conditional Risk,No,Deferred,Requires additional availability or leakage risk validation,112593
+days_in_waiting_list,Original,Unavailable,High Risk,No,Excluded,Unavailable at prediction time or unacceptable leakage risk,0
+customer_type,Original,Conditionally Available,Conditional Risk,No,Deferred,Requires additional availability or leakage risk validation,0
+adr,Original,Uncertain,Uncertain Risk,No,Deferred,Requires additional availability or leakage risk validation,0
+required_car_parking_spaces,Original,Uncertain,Uncertain Risk,No,Deferred,Requires additional availability or leakage risk validation,0
+total_of_special_requests,Original,Uncertain,Uncertain Risk,No,Deferred,Requires additional availability or leakage risk validation,0
+reservation_status,Original,Unavailable,Direct Leakage,No,Excluded,Unavailable at prediction time or unacceptable leakage risk,0
+reservation_status_date,Original,Unavailable,Direct Leakage,No,Excluded,Unavailable at prediction time or unacceptable leakage risk,0
+total_nights,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+has_weekend_stay,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+weekend_night_ratio,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,715
+total_guests,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,4
+total_children,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,4
+has_children,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,4
+is_solo_booking,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,4
+guest_type,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+arrival_month_num,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+arrival_quarter,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+arrival_season,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+arrival_day_of_week,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+is_weekend_arrival,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+arrival_month_sin,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+arrival_month_cos,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+lead_time_log,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+lead_time_group,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+is_same_day_booking,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+is_last_minute_booking,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0
+is_early_booking,Engineered,Available,Low Risk,Yes,Eligible,Expected booking-time availability and low leakage risk,0

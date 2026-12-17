@@ -1,0 +1,52 @@
+Feature,Feature Type,Availability,Leakage Risk,Current Candidate,Missing Count
+hotel,Original,Available,Low Risk,Yes,0
+lead_time,Original,Available,Low Risk,Yes,0
+arrival_date_year,Original,Available,Low Risk,Yes,0
+arrival_date_month,Original,Available,Low Risk,Yes,0
+arrival_date_week_number,Original,Available,Low Risk,Yes,0
+arrival_date_day_of_month,Original,Available,Low Risk,Yes,0
+stays_in_weekend_nights,Original,Available,Low Risk,Yes,0
+stays_in_week_nights,Original,Available,Low Risk,Yes,0
+adults,Original,Available,Low Risk,Yes,0
+children,Original,Available,Low Risk,Yes,4
+babies,Original,Available,Low Risk,Yes,0
+meal,Original,Available,Low Risk,Yes,0
+country,Original,Conditionally Available,Conditional Risk,No,488
+market_segment,Original,Available,Low Risk,Yes,0
+distribution_channel,Original,Available,Low Risk,Yes,0
+is_repeated_guest,Original,Conditionally Available,Conditional Risk,No,0
+previous_cancellations,Original,Conditionally Available,Conditional Risk,No,0
+previous_bookings_not_canceled,Original,Conditionally Available,Conditional Risk,No,0
+reserved_room_type,Original,Available,Low Risk,Yes,0
+assigned_room_type,Original,Unavailable,High Risk,No,0
+booking_changes,Original,Unavailable,High Risk,No,0
+deposit_type,Original,Uncertain,Uncertain Risk,No,0
+agent,Original,Conditionally Available,Conditional Risk,No,16340
+company,Original,Conditionally Available,Conditional Risk,No,112593
+days_in_waiting_list,Original,Unavailable,High Risk,No,0
+customer_type,Original,Conditionally Available,Conditional Risk,No,0
+adr,Original,Uncertain,Uncertain Risk,No,0
+required_car_parking_spaces,Original,Uncertain,Uncertain Risk,No,0
+total_of_special_requests,Original,Uncertain,Uncertain Risk,No,0
+reservation_status,Original,Unavailable,Direct Leakage,No,0
+reservation_status_date,Original,Unavailable,Direct Leakage,No,0
+total_nights,Engineered,Available,Low Risk,Yes,0
+has_weekend_stay,Engineered,Available,Low Risk,Yes,0
+weekend_night_ratio,Engineered,Available,Low Risk,Yes,715
+total_guests,Engineered,Available,Low Risk,Yes,4
+total_children,Engineered,Available,Low Risk,Yes,4
+has_children,Engineered,Available,Low Risk,Yes,4
+is_solo_booking,Engineered,Available,Low Risk,Yes,4
+guest_type,Engineered,Available,Low Risk,Yes,0
+arrival_month_num,Engineered,Available,Low Risk,Yes,0
+arrival_quarter,Engineered,Available,Low Risk,Yes,0
+arrival_season,Engineered,Available,Low Risk,Yes,0
+arrival_day_of_week,Engineered,Available,Low Risk,Yes,0
+is_weekend_arrival,Engineered,Available,Low Risk,Yes,0
+arrival_month_sin,Engineered,Available,Low Risk,Yes,0
+arrival_month_cos,Engineered,Available,Low Risk,Yes,0
+lead_time_log,Engineered,Available,Low Risk,Yes,0
+lead_time_group,Engineered,Available,Low Risk,Yes,0
+is_same_day_booking,Engineered,Available,Low Risk,Yes,0
+is_last_minute_booking,Engineered,Available,Low Risk,Yes,0
+is_early_booking,Engineered,Available,Low Risk,Yes,0
